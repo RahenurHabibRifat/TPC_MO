@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TPC Math Olympiad</title>
+    <link rel="icon" type="image/png" href="images/logo_web_rbg.png">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+</head>
+
+<body class="bg-gray-50">
+
+    <!--Navbar Section Start Here-->
+
+    <nav class="bg-white border-gray-200 dark:bg-gray-900">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+            <a href="./index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+                <img src="./images/logo_web_rbg.png" class="h-8" alt="TMO Logo" />
+                <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">TMO-25</span>
+            </a>
+            <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+                <button type="button" class="text-white bg-green-700 hover:bg-green-800 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm px-4 py-2 text-center dark:bg-green-600 dark:hover:bg-green-700 dark:focus:ring-green-800">
+                    <a href="https://docs.google.com/forms/d/1VIwAWwEwDxVO3BetUyWyXmv0RAnpX1jGnyehqLsKOlw/edit?pli=1" target="_blank" rel="noopener noreferrer">Registration</a>
+                </button>
+                <button data-collapse-toggle="navbar-cta" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+                    aria-controls="navbar-cta" aria-expanded="false">
+                    <span class="sr-only">Open main menu</span>
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                        viewBox="0 0 17 14">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M1 1h15M1 7h15M1 13h15" />
+                    </svg>
+                </button>
+            </div>
+            <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-cta">
+                <ul class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
+                    <li>
+                        <a href="./index.html" class="block py-2 px-3 md:p-0 text-white bg-green-700 rounded-sm md:bg-transparent md:text-green-700 md:dark:text-green-500" aria-current="page">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="./Syllabus.html" class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-green-700 md:dark:hover:text-green-500 dark:text-white dark:hover:bg-gray-700 md:dark:hover:bg-transparent dark:border-gray-700">Syllabus</a>
+                    </li>
+
+                    <li>
+                        <a href="./RulesSet.html" class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-green-700 md:dark:hover:text-green-500 dark:text-white dark:hover:bg-gray-700 md:dark:hover:bg-transparent dark:border-gray-700">Rules</a>
+                    </li>
+
+                    <li>
+                        <a href="./ContactUs.html" class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-green-700 md:dark:hover:text-green-500 dark:text-white dark:hover:bg-gray-700 md:dark:hover:bg-transparent dark:border-gray-700">Contact</a>
+                    </li>
+
+                    <li>
+                        <a href="#" data-modal-target="participantModal" data-modal-toggle="participantModal" class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-green-700 md:dark:hover:text-green-500 dark:text-white dark:hover:bg-gray-700 md:dark:hover:bg-transparent dark:border-gray-700">Accepted Participants</a>
+                    </li>
+
+                    <li>
+                        <a href="#" data-modal-target="participantModal-Result" data-modal-toggle="participantModal-Result" class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-green-700 md:dark:hover:text-green-500 dark:text-white dark:hover:bg-gray-700 md:dark:hover:bg-transparent dark:border-gray-700">Result</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!--Navbar Section End Here-->
+
+    <br />
+    <br />
+
+    <!-- Cover Section Start Here-->
+    <section class="flex flex-col md:flex-row items-center justify-between max-w-7xl mx-auto px-6 py-20 mt-24">
+        <!-- Left: Text -->
+        <div class="md:w-1/2 text-center md:text-left space-y-6">
+            <h1 class="text-5xl font-extrabold text-gray-900 leading-tight">
+                Welcome to <span class="text-green-600"><br />TPC Math Olympiad-2025</span>
+            </h1>
+
+            <p class="text-gray-600 text-lg">
+                ▶ <span class="text-blue-600 font-bold">রেজিস্ট্রেশন শুরু: ১০ ই নভেম্বর, ২০২৫</span> | 🛑 <span class="text-blue-600 font-bold">রেজিস্ট্রেশন শেষ: ২ রা ডিসেম্বর, ২০২৫</span> | 📝 <span class="text-blue-600 font-bold">পরীক্ষা: ১৩ ই ডিসেম্বর, ২০২৫, শনিবার (সকাল ১০:৩০ হতে)</span>                | 🏆 <span class="text-blue-600 font-bold">ফলাফল: ১৫ ই ডিসেম্বর, ২০২৫ </span>
+            </p>
+
+            <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                <a href="https://docs.google.com/forms/d/1VIwAWwEwDxVO3BetUyWyXmv0RAnpX1jGnyehqLsKOlw/edit?pli=1" class="bg-green-600 text-white px-6 py-3 rounded-lg shadow hover:bg-green-700 transition" target="_blank" rel="noopener noreferrer">
+                    Registration
+                </a>
+                <a href="https://tec-programming-club.onrender.com/" class="border border-green-600 text-green-600 px-6 py-3 rounded-lg hover:bg-green-50 transition" target="_blank" rel="noopener noreferrer">
+                    Learn More
+                </a>
+            </div>
+        </div>
+
+        <!-- Right: Image -->
+        <div class="md:w-1/2 mt-10 md:mt-0">
+            <img src="./images/logo_web_rbg.png" alt="Demo Image" class="w-full max-w-md mx-auto drop-shadow-lg">
+        </div>
+    </section>
+    <!--Cover Section End Here-->
+
+    <br />
+    <br />
+
+
+    <!--Objectives Section Start Here-->
+    <main class="max-w-7xl mx-auto p-6">
+        <header class="mb-6 text-center">
+            <h1 class="text-3xl font-extrabold text-green-600 mb-2 underline">Objectives of TMO-2025</h1>
+        </header>
+
+
+        <!-- Cards row: responsive grid -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+
+            <!-- Card 1 -->
+            <article class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 flex flex-col justify-center items-center text-center border-t-4 border-blue-500">
+                <div class="text-blue-600 text-5xl font-bold mb-4">∑</div>
+                <p class="text-gray-800 text-lg font-medium">গণিতের প্রতি আগ্রহ ও উদ্দীপনা সৃষ্টি করা</p>
+            </article>
+
+
+            <!-- Card 2 -->
+            <article class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 flex flex-col justify-center items-center text-center border-t-4 border-green-500">
+                <div class="text-green-600 text-5xl font-bold mb-4">∞</div>
+                <p class="text-gray-800 text-lg font-medium">সমস্যা সমাধানের দক্ষতা ও ধারণাগত জ্ঞান বৃদ্ধি করা</p>
+            </article>
+
+
+            <!-- Card 3 -->
+            <article class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 flex flex-col justify-center items-center text-center border-t-4 border-yellow-500">
+                <div class="text-yellow-500 text-5xl font-bold mb-4">√</div>
+                <p class="text-gray-800 text-lg font-medium">সমালোচনামূলক চিন্তা ও সৃজনশীলতা বিকাশ করা</p>
+            </article>
+
+
+            <!-- Card 4 -->
+            <article class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 flex flex-col justify-center items-center text-center border-t-4 border-red-500">
+                <div class="text-red-600 text-5xl font-bold mb-4">π</div>
+                <p class="text-gray-800 text-lg font-medium">মেধাবী শিক্ষার্থীদের সনাক্ত ও উৎসাহিত করা</p>
+            </article>
+
+
+            <!-- Card 5 -->
+            <article class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 flex flex-col justify-center items-center text-center border-t-4 border-red-500">
+                <div class="text-green-600 text-5xl font-bold mb-4">∫</div>
+                <p class="text-gray-800 text-lg font-medium">আত্মবিশ্বাস ও অধ্যবসায় গড়ে তোলা</p>
+            </article>
+
+
+            <!-- Card 6 -->
+            <article class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 flex flex-col justify-center items-center text-center border-t-4 border-black-500">
+                <div class="text-blue-600 text-5xl font-bold mb-4">Δ</div>
+                <p class="text-gray-800 text-lg font-medium">সহযোগিতা ও জ্ঞান বিনিময়ের সংস্কৃতি গড়ে তোলা</p>
+            </article>
+
+
+            <!-- Card 7 -->
+            <article class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 flex flex-col justify-center items-center text-center border-t-4 border-green-500">
+                <div class="text-red-600 text-5xl font-bold mb-4">θ</div>
+                <p class="text-gray-800 text-lg font-medium">বাস্তব জীবনের সাথে গণিতের সংযোগ তুলে ধরা</p>
+            </article>
+
+
+            <!-- Card 8 -->
+            <article class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 p-6 flex flex-col justify-center items-center text-center border-t-4 border-black-500">
+                <div class="text-yellow-500 text-5xl font-bold mb-4">∞</div>
+                <p class="text-gray-800 text-lg font-medium">প্রতিষ্ঠানে গণিত সংস্কৃতি ও প্রতিযোগিতার ঐতিহ্য গড়ে তোলা</p>
+            </article>
+
+
+        </section>
+    </main>
+    <!--Objective Section End Here-->
+
+    <br />
+
+    <!--Host Section is Start-->
+
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-extrabold text-green-600 mb-4 underline">Honorable Host</h2>
+            <p class="text-gray-600 mb-10 text-lg">
+                Our event is proudly hosted by the following prestigious organizations
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <!-- Host 1 -->
+                <div class="flex flex-col items-center bg-green-50 border border-green-300 rounded-2xl shadow-md hover:bg-green-100 hover:shadow-xl transition-all duration-300">
+                    <h1 class="text-green-400 ">Hosted By</h1>
+                    <br />
+                    <img class="w-24 h-24 rounded-full mb-4 border-4 border-green-400" src="./images/tecLogo.png" alt="TEC Logo" />
+                    <h3 class="text-2xl font-bold text-gray-800 mb-2">TMSS Engineering College</h3>
+
+                </div>
+
+                <!-- Host 2 -->
+                <div class="flex flex-col items-center bg-green-50 border border-green-300 rounded-2xl shadow-md hover:bg-green-100 hover:shadow-xl transition-all duration-300">
+                    <h1 class="text-green-400 ">Co-hosted By</h1>
+                    <br />
+                    <img class="w-24 h-24 rounded-full mb-4 border-4 border-green-400" src="./images/bstuLogo.png" alt="University Logo" />
+                    <h3 class="text-2xl font-bold text-gray-800 mb-2">
+                        Bogura Science and Technology University
+                    </h3>
+                    <br />
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--Host Section End-->
+
+    <br/>
+    <br/>
+
+
+    <!-- Footer Section Starts -->
+    <footer class="bg-gray-900 text-white text-center py-6">
+        <p class="text-lg font-semibold">&copy; 2025 TEC Programming Club | All Rights Reserved</p>
+
+        <div class="mt-3 flex justify-center space-x-6">
+            <a href="https://www.facebook.com/TPCMathOlympiad2025" target="_blank" class="hover:text-blue-400 transition">
+            🅕 <span>Facebook Page</span>
+        </a>
+            <a href="https://www.facebook.com/groups/1859088128033252" target="_blank" class="hover:text-green-400 transition">
+            👥 Facebook Group
+        </a>
+            <a href="mailto:tpcmatholympiad@gmail.com" class="hover:text-red-400 transition">
+            ✉️ tpcmatholympiad@gmail.com
+        </a>
+        </div>
+    </footer>
+    <!--Footer Section Ends-->
+
+</body>
+
+
+
+<!--Modal Section Of Accepted Participants-->
+<div id="participantModal" tabindex="-1" aria-hidden="true" class="hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full">
+    <div class="relative p-4 w-full max-w-md max-h-full">
+        <div class="relative bg-white rounded-2xl shadow-lg dark:bg-gray-700">
+            <div class="flex items-center justify-between p-4 border-b rounded-t dark:border-gray-600">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white">
+                    Notice
+                </h3>
+                <button type="button" class="text-gray-400 bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm w-8 h-8 ms-auto inline-flex justify-center items-center dark:hover:bg-gray-600 dark:hover:text-white" data-modal-hide="participantModal">
+            ✖
+          </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-6 text-center">
+                <p class="text-gray-700 text-lg font-medium">
+                    🟢 <span class="font-semibold">Accepted Participant Section</span> is Added Soon!
+                </p>
+            </div>
+
+            <!-- Footer -->
+            <div class="flex justify-center pb-6">
+                <button data-modal-hide="participantModal" class="bg-blue-700 text-white px-5 py-2 rounded-lg font-medium hover:bg-blue-800 transition">
+            OK
+          </button>
+            </div>
+        </div>
+    </div>
+</div>
+<!--Modal Section Ends Here-->
+
+<!-- Modal Section Of Result -->
+<div id="participantModal-Result" tabindex="-1" aria-hidden="true" class="hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full">
+    <div class="relative p-4 w-full max-w-md max-h-full">
+        <div class="relative bg-white rounded-2xl shadow-lg dark:bg-gray-700">
+            <!-- Header -->
+            <div class="flex items-center justify-between p-4 border-b rounded-t dark:border-gray-600">
+                <h3 class="text-lg font-semibold text-gray-900 dark:text-white">
+                    Notice
+                </h3>
+                <button type="button" class="text-gray-400 bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm w-8 h-8 ms-auto inline-flex justify-center items-center dark:hover:bg-gray-600 dark:hover:text-white" data-modal-hide="participantModal-Result">
+                    ✖
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-6 text-center">
+                <p class="text-gray-700 text-lg font-medium">
+                    🏆 <span class="font-semibold">Result Publish:</span> 15.12.2025 2.00 PM
+                </p>
+            </div>
+
+            <!-- Footer -->
+            <div class="flex justify-center pb-6">
+                <button data-modal-hide="participantModal-Result" class="bg-blue-700 text-white px-5 py-2 rounded-lg font-medium hover:bg-blue-800 transition">
+                    OK
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Modal Section Ends Here -->
+
+
+<script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+
+</html>
